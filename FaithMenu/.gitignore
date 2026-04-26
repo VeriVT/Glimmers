@@ -1,0 +1,8 @@
+.next
+out
+dist
+node_modules
+.env.local
+.vercel
+coverage
+.DS_Store

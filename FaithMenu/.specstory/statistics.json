@@ -1,0 +1,13 @@
+{
+  "sessions": {
+    "019d6f93-af48-7a80-8ba2-49fc9b1a4c9d": {
+      "user_message_count": 3,
+      "agent_message_count": 149,
+      "start_timestamp": "2026-04-09T00:13:31.910Z",
+      "end_timestamp": "2026-04-10T18:50:14.172Z",
+      "markdown_size_bytes": 243202,
+      "provider": "codex-cli",
+      "last_updated": "2026-04-10T21:02:21Z"
+    }
+  }
+}

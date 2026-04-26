@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-midnight text-slate-100 antialiased;
+  background:
+    radial-gradient(circle at top, rgba(69, 182, 255, 0.16), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(109, 36, 77, 0.2), transparent 30%),
+    linear-gradient(180deg, #091022 0%, #060913 100%);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(117, 226, 255, 0.24) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(117, 226, 255, 0.22);
+  border-radius: 999px;
+}
+
+.glass-panel {
+  @apply rounded-glass border border-white/10 bg-white/5 backdrop-blur-xl shadow-glass;
+}
+
+.grid-sheen {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.frost-line {
+  position: relative;
+}
+
+.frost-line::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    135deg,
+    rgba(122, 214, 255, 0.3),
+    rgba(255, 255, 255, 0.08),
+    rgba(216, 180, 95, 0.16)
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
